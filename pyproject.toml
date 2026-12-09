@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fileorg"
+version = "1.0.0"
+description = "منظّم الملفات والتقارير — المشروع التالت من كورس Python من الصفر"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+pretty = ["rich>=13.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+fileorg = "fileorg.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fileorg*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
